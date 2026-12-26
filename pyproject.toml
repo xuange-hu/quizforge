@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quizforge"
+version = "0.1.0"
+description = "Generate interactive quizzes and flashcards from any document (markdown/text) — deterministic, no LLM needed."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "xuange-hu", email = "2149394574@qq.com" }]
+keywords = ["education", "quiz", "flashcard", "learning", "anki", "study"]
+
+[project.scripts]
+quizforge = "quizforge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
